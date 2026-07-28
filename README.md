@@ -13,7 +13,7 @@ MusicClean 是一个 Windows 本地 AI 音频分离原型，可将单个 MP3、W
 
 - 拖放或选择单个 MP3、WAV、FLAC 文件
 - 原曲、人声、伴奏切换试听
-- RTX 5070 Ti CUDA 加速
+- CUDA 加速
 - BS-RoFormer 高质量二轨分离
 - WAV 24-bit、FLAC、MP3 320 kbps 导出
 - 推理运行于独立进程，支持取消
@@ -30,7 +30,7 @@ cd D:\MUSICCLEAN
 .\setup.ps1
 ```
 
-该脚本会在 `D:\MUSICCLEAN\.venv` 创建独立 Python 环境，并下载 GPU 依赖。不会在 C 盘安装新软件。
+该脚本会在 `D:\MUSICCLEAN\.venv` 创建独立 Python 环境，并下载 GPU 依赖。
 
 ## 启动
 
