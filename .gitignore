@@ -1,0 +1,14 @@
+.venv/
+.local/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+cache/
+models/
+output/
+temp/
+runtime/
+*.log
+assets/musicclean-icon-source.png
